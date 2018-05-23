@@ -9,5 +9,5 @@ Es una de las áreas principales al ser la encargada de el manejo del dinero en 
 *	Se encarga de hacer entregas a domicilio de material como grava, arena, block, recibe notas de pedidos a entregar por parte del área de ventas los cuales se les marca fecha y hora límite para su entrega.
 
 ###             VENTAS
-*	encargada de darle la mejor atención posible al cliente de buscar y venderle el producto que desea y la realización de notas de las ventas que posteriormente son enviadas al área de caja 
+*	Encargada de darle la mejor atención posible al cliente de buscar y venderle el producto que desea y la realización de notas de las ventas que posteriormente son enviadas al área de caja 
 
