@@ -1,7 +1,7 @@
 # Índice.
 1. [Código de Ética y Conducta](https://github.com/EstebanIslas/Proyecto_Final_3eo/wiki/C%C3%B3digo-de-%C3%89tica-y-Conducta)
-2. [Antecedentes.](https://github.com/EstebanIslas/Proyecto_Final_3eo/wiki/Antecedentes-de-la-empresa)
-3. Atribuciones
+2. [Antecedentes.](https://github.com/EstebanIslas/Proyecto_Final_3eo/wiki/Antecedentes-de-la-empresa.)
+3. Atribuciones.
 4. Misión y Visión
 5. Marco Jurídico y Administrativo.
 6. Organigrama
